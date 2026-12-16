@@ -1,0 +1,15 @@
+{
+  "name": "SafeLock Repo",
+  "description": "Official APT Repository for SafeLock iOS Tweak",
+  "url": "",
+  "fallbackUrl": "https://hoangnhatkhang24062.github.io/SafelockRepo/",
+  "accent": "#7c6cff",
+  "iconGlyph": "lock",
+  "maintainer": "hoangnhatkhang24062",
+  "suite": "stable",
+  "codename": "ios",
+  "version": "1.0",
+  "links": [
+    { "title": "GitHub", "url": "https://github.com/hoangnhatkhang24062/SafelockRepo" }
+  ]
+}
