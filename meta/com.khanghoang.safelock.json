@@ -1,0 +1,17 @@
+{
+  "name": "Safelock",
+  "tagline": "SafeLock screen for iOS 15/16 rootless",
+  "description": [
+    "SafeLock screen for iOS 15/16 rootless.",
+    "",
+    "Sửa phần mô tả này: liệt kê tính năng của tweak, hỗ trợ Markdown."
+  ],
+  "glyph": "lock",
+  "tint": "#7c6cff",
+  "author": "hoangnhatkhang24062",
+  "requires": "iOS 15 - 16 (rootless)",
+  "featured": true,
+  "screenshots": [],
+  "changelog": [],
+  "links": []
+}
