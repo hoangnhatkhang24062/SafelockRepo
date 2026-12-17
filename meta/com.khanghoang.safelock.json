@@ -4,38 +4,40 @@
   "description": [
     "SafeLock screen for iOS 15/16 rootless.",
     "",
-    "
-Mới
-Khóa tạm khi nhập sai nhiều lần: nhập sai đủ 5 lần thì bàn phím khóa 1 phút, 10 lần khóa 5 phút, 15 lần khóa 15 phút, từ 20 lần trở đi khóa 30 phút. Trong lúc khóa, dòng trạng thái đếm ngược và các phím không nhận. Nhập đúng mật khẩu thì bộ đếm về 0.
-Lưu ảnh người nhập sai vào ứng dụng Ảnh: mỗi tấm ảnh chụp từ camera trước được lưu thêm một bản vào thư viện Ảnh. Bản trong /var/mobile/Library/Safelock/Intruders/ vẫn được giữ (tối đa 30 ảnh gần nhất).
-Thêm hai công tắc trong Cài đặt > Safelock, mặc định bật: Lưu ảnh vào ứng dụng Ảnh và Khóa tạm khi nhập sai nhiều lần.
-Tính năng chính
-Khóa bằng nút trong Trung tâm điều khiển hoặc nhấn đồng thời Tăng + Giảm âm lượng: màn hình đen, tối hẳn, chặn nút nguồn, âm lượng và Home.
-Mở khóa: nhấn Tăng âm lượng 3 lần để hiện bàn phím, nhập đúng mật khẩu 4 số.
-Chụp ảnh người nhập sai mật khẩu bằng camera trước.
-Tắt Wi-Fi và sóng khi khóa, tự khóa khi pin thấp (tùy chọn, mặc định tắt).
-Mọi tùy chỉnh nằm trong Cài đặt > Safelock.
-Yêu cầu
-iOS 15 / 16, jailbreak rootless (Dopamine, palera1n rootless)
-Cần cài thêm preferenceloader và CCSupport
-Lưu ý
-Việc chụp ảnh và lưu vào ứng dụng Ảnh dùng quyền camera và quyền Ảnh trong SpringBoard, nên có thể không hoạt động trên một số bản iOS. Nếu ảnh không vào ứng dụng Ảnh thì vẫn có trong thư mục Intruders (xem bằng Filza).
-Từ iOS 14, dùng camera có thể bật chấm xanh ở thanh trạng thái.
-Bộ đếm nhập sai chỉ nằm trong bộ nhớ, respring sẽ đặt lại về 0.
-Nên đặt Tự động khóa (Auto-Lock) thành Không bao giờ khi dùng.
-Nếu máy bị ép khởi động lại hoặc respring lúc đang khóa, chế độ máy bay, độ sáng và AssistiveTouch có thể kẹt ở trạng thái cũ, bạn chỉnh lại bằng tay.
-Không chặn được việc ép khởi động lại máy bằng tổ hợp nút cứng.
-Bản thử nghiệm, chưa kiểm tra nhiều trên máy thật.
-Bạn có thể tham gia discord của mình để nhận hỗ trợ : https://discord.gg/upbzGn8V2
-Cách để dùng : Bước 1, Thêm nguồn : hoangnhatkhang24062.github.io/SafelockRepo
-               Tìm kiếm tweak Safelock
-               Bước 2: Gạt bỏ mục wifi để tự động gửi vị trí về webhooks discord
-               Bước 3: Kéo xuống mục Nhận từ xa (discord) và dán kink webhooks : https://discord.com/api/webhooks/1582730068512342128/d1ce0PARr19Cak9Uk01rb6wPu97IznJT7EkKU400hWbxo2x_6MR0pibZwAoaCF9RFqJ
-Lưu ý! : Nếu máy vào Mode Safelock, mỗi 5p máy tự động gửi link googlemap về discord nếu có người biết cách để mỏ màn hình khóa thì nhập sai mk thì như mình nói ở trên sai nhiều thì khóa giây nhiều, máy sẽ tự động gửi thông báo ⚠️ Có người vừa nhập sai mật khẩu Safelock.
-         Nếu máy nhập mk đúng thì ✅ Máy đã được mở khóa bằng mật khẩu đúng.
-Mình sẽ build lại Guide cho trực quan, dễ hiểu hơn cho newbies và cố gắng fix lại 1 số bugs
-Dựa code trên cơ sở AI Claude, Tác giả viết : hoangnhatkhang
-Giờ viết : 9:00 Tối ngày 12/17/2026"
+    "Mới:",
+    "Khóa tạm khi nhập sai nhiều lần: nhập sai đủ 5 lần thì bàn phím khóa 1 phút, 10 lần khóa 5 phút, 15 lần khóa 15 phút, từ 20 lần trở đi khóa 30 phút. Trong lúc khóa, dòng trạng thái đếm ngược và các phím không nhận. Nhập đúng mật khẩu thì bộ đếm về 0.",
+    "Lưu ảnh người nhập sai vào ứng dụng Ảnh: mỗi tấm ảnh chụp từ camera trước được lưu thêm một bản vào thư viện Ảnh. Bản trong /var/mobile/Library/Safelock/Intruders/ vẫn được giữ (tối đa 30 ảnh gần nhất).",
+    "Thêm hai công tắc trong Cài đặt > Safelock, mặc định bật: Lưu ảnh vào ứng dụng Ảnh và Khóa tạm khi nhập sai nhiều lần.",
+    "",
+    "Tính năng chính:",
+    "Khóa bằng nút trong Trung tâm điều khiển hoặc nhấn đồng thời Tăng + Giảm âm lượng: màn hình đen, tối hẳn, chặn nút nguồn, âm lượng và Home.",
+    "Mở khóa: nhấn Tăng âm lượng 3 lần để hiện bàn phím, nhập đúng mật khẩu 4 số.",
+    "Chụp ảnh người nhập sai mật khẩu bằng camera trước.",
+    "Tắt Wi-Fi và sóng khi khóa, tự khóa khi pin thấp (tùy chọn, mặc định tắt).",
+    "Mọi tùy chỉnh nằm trong Cài đặt > Safelock.",
+    "",
+    "Yêu cầu:",
+    "iOS 15 / 16, jailbreak rootless (Dopamine, palera1n rootless).",
+    "Cần cài thêm preferenceloader và CCSupport.",
+    "",
+    "Lưu ý:",
+    "Việc chụp ảnh và lưu vào ứng dụng Ảnh dùng quyền camera và quyền Ảnh trong SpringBoard, nên có thể không hoạt động trên một số bản iOS. Nếu ảnh không vào ứng dụng Ảnh thì vẫn có trong thư mục Intruders (xem bằng Filza).",
+    "Từ iOS 14, dùng camera có thể bật chấm xanh ở thanh trạng thái.",
+    "Bộ đếm nhập sai chỉ nằm trong bộ nhớ, respring sẽ đặt lại về 0.",
+    "Nên đặt Tự động khóa (Auto-Lock) thành Không bao giờ khi dùng.",
+    "Nếu máy bị ép khởi động lại hoặc respring lúc đang khóa, chế độ máy bay, độ sáng và AssistiveTouch có thể kẹt ở trạng thái cũ, bạn chỉnh lại bằng tay.",
+    "Không chặn được việc ép khởi động lại máy bằng tổ hợp nút cứng.",
+    "Bản thử nghiệm, chưa kiểm tra nhiều trên máy thật.",
+    "Bạn có thể tham gia discord của mình để nhận hỗ trợ: https://discord.gg/upbzGn8V2",
+    "",
+    "Cách để dùng:",
+    "Bước 1: Thêm nguồn hoangnhatkhang24062.github.io/SafelockRepo, tìm kiếm tweak Safelock.",
+    "Bước 2: Gạt bỏ mục wifi để tự động gửi vị trí về webhook Discord.",
+    "Bước 3: Kéo xuống mục Nhận từ xa (discord) và dán link webhook: [DÁN_WEBHOOK_DISCORD_CỦA_BẠN_VÀO_ĐÂY]",
+    "",
+    "Lưu ý!: Nếu máy vào Mode Safelock, mỗi 5p máy tự động gửi link Google Maps về Discord. Nếu có người nhập sai mật khẩu, máy sẽ tự động gửi thông báo ⚠️ Có người vừa nhập sai mật khẩu Safelock. Nếu nhập đúng thì ✅ Máy đã được mở khóa bằng mật khẩu đúng.",
+    "Mình sẽ build lại Guide cho trực quan, dễ hiểu hơn cho newbies và cố gắng fix lại một số bugs.",
+    "Dựa code trên cơ sở AI Claude | Tác giả viết: hoangnhatkhang | Giờ viết: 9:00 Tối ngày 12/17/2026"
   ],
   "glyph": "lock",
   "tint": "#7c6cff",
