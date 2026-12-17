@@ -4,7 +4,8 @@
   "description": [
     "SafeLock screen for iOS 15/16 rootless.",
     "",
-    "Mới
+    "
+Mới
 Khóa tạm khi nhập sai nhiều lần: nhập sai đủ 5 lần thì bàn phím khóa 1 phút, 10 lần khóa 5 phút, 15 lần khóa 15 phút, từ 20 lần trở đi khóa 30 phút. Trong lúc khóa, dòng trạng thái đếm ngược và các phím không nhận. Nhập đúng mật khẩu thì bộ đếm về 0.
 Lưu ảnh người nhập sai vào ứng dụng Ảnh: mỗi tấm ảnh chụp từ camera trước được lưu thêm một bản vào thư viện Ảnh. Bản trong /var/mobile/Library/Safelock/Intruders/ vẫn được giữ (tối đa 30 ảnh gần nhất).
 Thêm hai công tắc trong Cài đặt > Safelock, mặc định bật: Lưu ảnh vào ứng dụng Ảnh và Khóa tạm khi nhập sai nhiều lần.
